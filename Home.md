@@ -28,6 +28,6 @@
 ![](https://github.com/GhubReader/GHubReader/blob/master/img/4508002.png)
 
   **左侧有目录栏，可以直接点击其它页面阅读，解决目前GitHub阅读的痛点**<br>
-  **第一次打开项目时，项目的目录获取会比较耗时间，请见谅一下，毕竟目前访问GitHub官网请求时间有点长**
+  （第一次打开项目时，项目的目录获取会比较耗时间，请见谅一下，毕竟目前访问GitHub官网请求时间有点长）
 
 ![](https://github.com/GhubReader/GHubReader/blob/master/img/450800-3.png)
